@@ -21,10 +21,3 @@
   for = "/img/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000, immutable"
-
-# Redirige bastianlab.com (sin www) a www para no duplicar contenido en Google
-[[redirects]]
-  from = "https://bastianlab.com/*"
-  to = "https://www.bastianlab.com/:splat"
-  status = 301
-  force = true

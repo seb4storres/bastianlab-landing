@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /gracias.html
 
-Sitemap: https://www.bastianlab.com/sitemap.xml
+Sitemap: https://bastianlab.com/sitemap.xml

@@ -5,7 +5,7 @@ Sitio estático (HTML + CSS + JS, sin dependencias). Se publica arrastrando la c
 ## Antes de publicar: 3 cambios obligatorios
 
 1. **Número de WhatsApp**: busca y reemplaza `000000000000` en todos los archivos por tu número con código de país, sin `+` ni espacios (ej. `573001234567` o `5215512345678`). El valor principal está al inicio de `main.js`.
-2. **Dominio**: si no usarás `www.bastianlab.com`, reemplaza ese texto en `index.html`, `robots.txt`, `sitemap.xml` y `netlify.toml`.
+2. **Dominio**: si no usarás `bastianlab.com`, reemplaza ese texto en `index.html`, `robots.txt`, `sitemap.xml` y `netlify.toml`.
 3. **Correo y redes**: el correo es `hola@bastianlab.com`; cámbialo si usarás otro. No hay enlace a Instagram: agrégalo en el pie de página (`index.html`) cuando tengas la cuenta.
 
 ## Marca
