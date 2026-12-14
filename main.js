@@ -2,7 +2,7 @@
    CONFIGURACIÓN: cambia aquí tu número de WhatsApp
    (código de país + número, sin "+", espacios ni guiones)
    ============================================================ */
-const WHATSAPP = "000000000000";
+const WHATSAPP = "573186596349";
 
 document.documentElement.classList.remove("no-js");
 
