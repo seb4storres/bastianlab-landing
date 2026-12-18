@@ -32,7 +32,7 @@ p{margin:0 0 1em}
 :focus-visible{outline:3px solid var(--blue-l);outline-offset:3px;border-radius:8px}
 
 /* Botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;font:600 16px/1 var(--f-body);padding:15px 24px;border-radius:12px;border:1.5px solid transparent;text-decoration:none;cursor:pointer;transition:transform .16s cubic-bezier(.23,1,.32,1),background .16s,border-color .16s,box-shadow .16s;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;font:600 16px/1 var(--f-body);padding:15px 24px;border-radius:12px;border:1.5px solid transparent;text-decoration:none;cursor:pointer;translate:var(--mx,0) var(--my,0);transition:transform .16s cubic-bezier(.23,1,.32,1),translate .4s cubic-bezier(.23,1,.32,1),background .16s,border-color .16s,box-shadow .16s;white-space:nowrap}
 .btn:active{transform:scale(.97)}
 .btn svg{width:19px;height:19px}
 .btn--sm{padding:11px 16px;font-size:14px;border-radius:10px}
@@ -283,6 +283,16 @@ p{margin:0 0 1em}
 .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.23,1,.32,1),transform .7s cubic-bezier(.23,1,.32,1)}
 .reveal.in{opacity:1;transform:none}
 .no-js .reveal{opacity:1;transform:none}
+.gsap-on .reveal{transition:none}
+
+/* Movimiento con GSAP (motion.js) */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+.steps__bar{display:none;height:2px;background:var(--line-d);border-radius:2px;margin:0 0 28px;overflow:hidden}
+.steps__bar span{display:block;height:100%;background:linear-gradient(90deg,var(--cyan-l),var(--blue-l));transform-origin:left center}
+.section--dark.is-pinned{min-height:100vh;display:flex;align-items:center}
+.is-pinned .steps__bar{display:block}
 
 .hero__grid>*,.product>*,.contact__grid>*,.faq-wrap>*,.pillars>*{min-width:0}
 

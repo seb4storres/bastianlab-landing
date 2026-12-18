@@ -30,12 +30,12 @@ menu.querySelectorAll("a").forEach((a) =>
 const nav = document.querySelector(".nav");
 addEventListener("scroll", () => nav.classList.toggle("is-scrolled", scrollY > 10), { passive: true });
 
-/* Animación de aparición */
+/* Animación de aparición (respaldo si motion.js no se activa) */
 const io = new IntersectionObserver(
   (entries) => entries.forEach((e) => e.isIntersecting && (e.target.classList.add("in"), io.unobserve(e.target))),
   { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
 );
-document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+if (!window.__motion) document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
 /* Cuadro de diálogo de captura de datos */
 const modal = document.getElementById("lead-modal");
